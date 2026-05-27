@@ -1,0 +1,186 @@
+:root {
+    --primary-bg-color: hsl(13, 16%, 89%) ;
+    --color-red-color: hsl(14, 86%, 42%) ;
+    --color-h4-: hsl(14, 25%, 72%);
+    --color-: hsl(6, 15%, 51%);
+    
+    --green-color: hsl(159, 69%, 38%) ;
+    --rose-50-color: hsl(20, 50%, 98%) ;
+    --rose-900-color: hsl(14, 65%, 9%) ;
+}
+
+body{
+    background-color: var(--primary-bg-color);
+    overflow-x: hidden;
+    height: 100vh;
+}
+
+*, *::before, *::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}   
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100vw;
+    height: 100vh;  
+    position: relative;
+    right: 8rem;
+    flex-wrap: wrap;
+}
+
+main{
+    padding: 2rem 2rem ;
+    display: flex;
+    margin: 2rem;
+    font-family: Arial;
+    /* flex-wrap: wrap; */
+   
+}
+
+section{margin: .5rem .5rem;}
+section .waffle{
+    width: 20vw;
+    max-height: 40vh;
+    border-radius: .7rem;
+   
+}
+
+section .ten {
+    background-color: var(--rose-50-color);
+    width: 25vw;
+    height: 50vh;
+   margin-top: -5rem;
+   border-radius: .7rem;
+   position: relative;
+   right: 7rem;
+  
+
+}
+
+.desserts {
+    position: relative;
+    bottom: 3rem;
+   font-family: Arial;
+   left: 1rem;
+}
+
+section .cart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .6rem;
+  width: 10vw;
+  border-radius: 2rem;
+  position: relative;
+  bottom: 1.7rem;
+  left: 4rem;
+  font-weight: 700;
+}
+
+.container h4{
+   color: var(--color-h4-);
+}
+
+.container h5{
+    color: var(--color-red-color);
+   
+}
+
+section .article {
+    font-family: Arial;
+    position: relative;
+    bottom: 1rem;
+    line-height: 2rem;
+   font-size: 15px;
+}
+
+section .ten h1{
+    color: var(--color-red-color);
+   margin: 3rem;
+   padding-top: 1rem;
+    
+}
+
+.ten img {
+   margin: auto 7rem;
+}
+
+.ten p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial;
+    color: var(--color-);
+
+}
+
+@media screen and (max-width: 800px) {
+   
+    .container{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 100vw;
+       position: relative;
+       /* left: 1rem; */
+       right: 2.5rem;
+
+    }
+   main{
+    display: grid;
+   }
+
+    section .waffle {
+        width: 40vw;
+    }
+    section .cart{
+        width: 25vw;
+    }
+    section .ten{
+        position: relative;
+        top: 63rem;
+        left: 22rem;
+        width: 40vw;
+        height: 40vh;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    
+    .container{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        max-width: 100vw;
+        position: relative;
+        /* left: .5rem; */
+        right: 1rem;
+    }
+    main{
+        display: block;
+        overflow-x: hidden;
+    }
+
+    section .waffle {
+        width: 100vw;
+    }
+
+    section .cart {
+        width: 45vw;
+        font-size: 18px;
+    }
+    .desserts{
+       padding-top: 3rem;
+    }
+
+    section .ten{
+        position: relative;
+        top: 80rem;
+       
+        width: 40vw;
+        height: 40vh;
+    }
+}
+
